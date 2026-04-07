@@ -32,5 +32,5 @@ En nuestro sistema se utilizan principalmente dos tablas: la tabla *usuario* y l
 - La tabla *usuario* contiene campos como id de tipo INT (clave primaria y autoincremental) para identificar a cada usuario, nombre_usuario de tipo VARCHAR para almacenar el nombre, 
 y clave también VARCHAR para la contraseña.
 - La tabla *reportes* incluye id como INT, descripcion como TEXT o VARCHAR para detallar el problema, ubicacion como VARCHAR para indicar el lugar, estado como VARCHAR para
-- el seguimiento del reporte, y fecha_registro como DATETIME para guardar la fecha y hora. Se eligieron estos tipos de datos porque INT es eficiente para identificadores,
-- VARCHAR permite almacenar texto de longitud variable sin desperdiciar espacio, TEXT es útil para descripciones más largas y DATETIME permite registrar con precisión cuándo ocurren los eventos.
+el seguimiento del reporte, y fecha_registro como DATETIME para guardar la fecha y hora. Se eligieron estos tipos de datos porque INT es eficiente para identificadores,
+VARCHAR permite almacenar texto de longitud variable sin desperdiciar espacio, TEXT es útil para descripciones más largas y DATETIME permite registrar con precisión cuándo ocurren los eventos.
